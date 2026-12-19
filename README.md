@@ -220,7 +220,7 @@ DSH_IMAGE_REPOSITORY=ghcr.io/runzhliu/deepseek-harness \
 
 ```bash
 cp .env.lan.example .env.lan
-docker run --rm -it caddy:2.11.4-alpine caddy hash-password
+docker run --rm -it caddy:2.11-alpine caddy hash-password
 ```
 
 编辑 `.env.lan`：填写**确切 LAN IP**（禁止 `0.0.0.0`）、客户端可解析的内网域名或 IP、单引号包裹的 bcrypt 哈希及可选工作区，然后启动：

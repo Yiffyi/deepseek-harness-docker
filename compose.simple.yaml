@@ -2,7 +2,7 @@ services:
   dsh:
     build:
       dockerfile: Dockerfile.simple
-    image: ${DSH_IMAGE_REPOSITORY:-ghcr.io/yiffyi/deepseek-harness-docker}:${DSH_IMAGE_VERSION:-0.2.1-rc.3-r1}
+    image: ${DSH_IMAGE_REPOSITORY:-ghcr.io/yiffyi/deepseek-harness-docker}:${DSH_IMAGE_VERSION:-0.3.0-rc.4}
     environment:
       DSH_SOCAT_ENABLED: 1
       DSH_TELEMETRY_DISABLED: "1"
@@ -17,7 +17,7 @@ services:
     # Chromium uses /dev/shm for renderer processes. This mirrors the useful
     # runtime setting from docker-antigravity without adopting its amd64-only
     # desktop base image.
-    shm_size: "1gb"
+    shm_size: "256mb"
     pids_limit: 512
     restart: unless-stopped
     network_mode: service:caddy

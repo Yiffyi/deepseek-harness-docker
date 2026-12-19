@@ -1,0 +1,10 @@
+packages:
+  - .
+
+virtualStoreType: global
+# globalVirtualStoreDir: /tmp/dsh-web-npm
+# storeDir: /tmp/dsh-web-npm
+
+nodeLinker: isolated
+# nodeLinker: hoisted
+autoInstallPeers: false
